@@ -223,7 +223,7 @@ This payload will cause the JSON parser to crash when processing the malformed U
 
 ## References
 
-- **CVE**: To be assigned
+- **CVE**: CVE-2025-10948
 - **Discovery Method**: Static analysis of libjson.so binary
 - **Analysis Tool**: IDA Pro with custom MCP integration
 - **Affected Function**: parse_json_element at 0xf7ef6992
